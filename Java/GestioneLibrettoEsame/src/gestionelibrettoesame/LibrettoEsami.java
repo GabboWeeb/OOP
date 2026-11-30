@@ -16,14 +16,12 @@ import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.io.Serializable;
 import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
 import java.util.Scanner;
-import java.util.Set;
 import java.util.TreeMap;
 import java.util.TreeSet;
 import java.util.logging.Level;
@@ -34,13 +32,13 @@ import java.util.logging.Logger;
  * @author gabri
  */
 public class LibrettoEsami implements Serializable {
-    private Map<String, TreeSet<EsameSuperato>> libretto;
-    
     private static int cont;
     
     static {
         cont = 0;
     }
+    
+    private Map<String, TreeSet<EsameSuperato>> libretto;
     
     public LibrettoEsami() {
         this.libretto = new TreeMap<>();
