@@ -38,7 +38,7 @@ public class LibrettoEsami implements Serializable {
         cont = 0;
     }
     
-    private Map<String, TreeSet<EsameSuperato>> libretto;
+    private final Map<String, TreeSet<EsameSuperato>> libretto;
     
     public LibrettoEsami() {
         this.libretto = new TreeMap<>();
