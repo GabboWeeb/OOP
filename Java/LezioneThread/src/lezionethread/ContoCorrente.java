@@ -17,7 +17,8 @@ public class ContoCorrente {
         this.saldo = saldo;
     }
     
-    public double getSaldo() {
+    //Sincronizzazione direttamente sulla risorsa condivisa, ma classe non thread-safe
+    public synchronized double getSaldo() {
         return saldo;
     }
     
@@ -25,8 +26,10 @@ public class ContoCorrente {
         if(importo <= 0) {
             throw new RuntimeException("Non è possibile versare " + importo);
         }
-        
-        saldo += importo;
+        //Sincronizzazione thread-safe
+        synchronized(this) {
+            saldo += importo;
+        }
     }
     
     public void preleva(double importo) {
@@ -34,7 +37,10 @@ public class ContoCorrente {
             throw new RuntimeException("Non è possibile prelevare " + importo);
         }
         
-        saldo -= importo;
+        //Sincronizzazione thread-safe
+        synchronized(this) {
+            saldo -= importo;
+        }
     }
     
 }
