@@ -34,8 +34,12 @@ public class SpendiSpendi implements Runnable {
             }
             
             double importo = 50*(r.nextInt(19) + 1);
-            c.preleva(importo);
-            System.out.println("Il thread " + Thread.currentThread().getName() + " ha prelevato " + importo + ". Nuovo saldo: " + c.getSaldo());
+            
+            //Sincronizzazione sui thread
+            synchronized(c) {
+                c.preleva(importo);
+                System.out.println("Il thread " + Thread.currentThread().getName() + " ha prelevato " + importo + ". Nuovo saldo: " + c.getSaldo());
+            }
         }
     }
     

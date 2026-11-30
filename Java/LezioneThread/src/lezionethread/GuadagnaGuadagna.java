@@ -39,9 +39,12 @@ public class GuadagnaGuadagna implements Runnable {
             }
             
             double importo = 50*(r.nextInt(19) + 1);
-            c.versa(importo);
             
-            System.out.println("Il thread " + Thread.currentThread().getName()+ " ha versato " + importo + ". Nuovo saldo: " + c.getSaldo());
+            //Sincronizzazione sui thread
+            synchronized(c) {
+                c.versa(importo);
+                System.out.println("Il thread " + Thread.currentThread().getName()+ " ha versato " + importo + ". Nuovo saldo: " + c.getSaldo());
+            }
         }
         
     }
