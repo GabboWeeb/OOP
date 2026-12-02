@@ -49,8 +49,11 @@ public class EQReport implements Iterable<EQEvent> {
     }
     
     public static EQReport readFromTextFile(String filename) {
+        
+        //Istanzio un EQReport per prendere dal file i vari eventi e inserirli qui
         EQReport eqr = new EQReport("Report from textfile: " + filename);
         
+        //
         try(BufferedReader reader = new BufferedReader(new FileReader(filename))) {
             
             //Questa sarà la linea che il BufferedReader leggerà
@@ -74,7 +77,7 @@ public class EQReport implements Iterable<EQEvent> {
                 e.setCatalog(i.next());
                 e.setContributor(i.next());
                 e.setContributorID(i.next());
-                e.setMagAuthor(i.next());
+                e.setMagType(i.next());
                 e.setMagnitude(i.nextDouble());
                 e.setMagAuthor(i.next());
                 e.setEventLocationName(i.next());

@@ -104,22 +104,31 @@ public class FXMLDocumentController implements Initializable {
         studentList.remove(s);
     }
 
-    @FXML
     private void updateCode(TableColumn.CellEditEvent<Student,String> event) {
         Student s = studentTable.getSelectionModel().getSelectedItem();
         s.setCode(event.getNewValue());
     }
 
-    @FXML
     private void updateName(TableColumn.CellEditEvent<Student,String> event) {
         Student s = studentTable.getSelectionModel().getSelectedItem();
         s.setName(event.getNewValue());
     }
 
-    @FXML
     private void updateSurname(TableColumn.CellEditEvent<Student,String> event) {
         Student s = studentTable.getSelectionModel().getSelectedItem();
         s.setSurname(event.getNewValue());
+    }
+
+    @FXML
+    private void updateName(TableColumn.CellEditEvent<S, T> event) {
+    }
+
+    @FXML
+    private void updateSurname(TableColumn.CellEditEvent<S, T> event) {
+    }
+
+    @FXML
+    private void updateCode(TableColumn.CellEditEvent<S, T> event) {
     }
     
 }
