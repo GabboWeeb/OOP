@@ -26,7 +26,7 @@ public class ContoCorrente {
         if(importo <= 0) {
             throw new RuntimeException("Non è possibile versare " + importo);
         }
-        //Sincronizzazione sulla risorsa thread-safe
+        //Sincronizzazione sulla risorsa
         //synchronized(this) {
             saldo += importo;
         //}
@@ -37,7 +37,7 @@ public class ContoCorrente {
             throw new RuntimeException("Non è possibile prelevare " + importo);
         }
         
-        //Sincronizzazione sulla risorsa thread-safe
+        //Sincronizzazione sulla risorsa
         //synchronized(this) {
             saldo -= importo;
         //}

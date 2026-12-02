@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ClassDiagram name="ProgettoSoftware">
+  <ClassDiagramComponents>
+    <Class name="MainFX" package="com.mycompany.progettosoftware" visibility="public" xPosition="20.0" yPosition="20.0">
+      <Fields/>
+      <Constructors/>
+      <Methods>
+        <Method name="start" returnType="void" visibility="public">
+          <Argument type="Stage" name="stage"/>
+        </Method>
+        <Method name="voceMenu" returnType="Button" visibility="private">
+          <Argument type="String" name="testo"/>
+          <Argument type="boolean" name="attiva"/>
+        </Method>
+        <Method name="iconaCappello" returnType="Group" visibility="private"/>
+        <Method name="riquadro" returnType="VBox" visibility="private">
+          <Argument type="String" name="etichetta"/>
+          <Argument type="String" name="valore"/>
+          <Argument type="boolean" name="pericolo"/>
+        </Method>
+        <Method name="pulsante" returnType="Button" visibility="private">
+          <Argument type="String" name="testo"/>
+        </Method>
+        <Method name="colonna" returnType="TableColumn&lt;String[], String&gt;" visibility="private">
+          <Argument type="String" name="nome"/>
+          <Argument type="int" name="indice"/>
+        </Method>
+        <Method name="colonnaStato" returnType="TableColumn&lt;String[], String&gt;" visibility="private"/>
+        <Method name="main" returnType="void" visibility="public" isStatic="true">
+          <Argument type="String[]" name="args"/>
+        </Method>
+      </Methods>
+    </Class>
+  </ClassDiagramComponents>
+  <ClassDiagramRelations/>
+</ClassDiagram>
